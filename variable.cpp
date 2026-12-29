@@ -1,5 +1,7 @@
 #include<iostream>
 int main(){
+
+    const std::string my_Name = "Ratan";  //This is const variable that cannot be changable further.we cannot assign anything to it further.
     int x; //Declaration of the variable(here it is integer)
     x=10; //Assignment of the variable
 
